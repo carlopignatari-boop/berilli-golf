@@ -7,17 +7,17 @@
       "circolo": "MODENA",
       "stbl": "35",
       "ags": 99.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 23.8,
+      "pcc": 0.0,
+      "sd": 23.8,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxV": 23.4,
       "idxN": 23.4,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/b1e9edcb-c5f0-f111-84e9-70a8a532fcae",
-      "top8": false,
+      "top8": true,
       "n": 1
     },
     {
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/9e959940-f293-f111-8075-7c1e5285a3ef",
       "top8": true,
       "n": 20
-    },
-    {
-      "data": "08/08/2026",
-      "buche": "18",
-      "gara": "TICKET TO PARADISE",
-      "circolo": "TERRE DI CANOSSA",
-      "stbl": "35",
-      "ags": 100.0,
-      "pcc": 0.0,
-      "sd": 24.3,
-      "sd_est": null,
-      "cr": 71.4,
-      "sr": 133.0,
-      "idxV": 23.7,
-      "idxN": 23.6,
-      "var": -0.1,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/010dad15-2e93-f111-8075-000d3a2da5c0",
-      "top8": true,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 23.4,
     "theoretical_idx": 23.4
   },
-  "updated_at": "05/12/2026 19:28",
+  "updated_at": "06/12/2026 14:04",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2030,6 +2010,12 @@
     {
       "d": "28/11/2026",
       "sd": 31.0,
+      "iv": 23.4,
+      "in": 23.4
+    },
+    {
+      "d": "05/12/2026",
+      "sd": 23.8,
       "iv": 23.4,
       "in": 23.4
     }
