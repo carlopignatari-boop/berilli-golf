@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": "31",
       "ags": 103.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 27.4,
+      "pcc": 1.0,
+      "sd": 26.5,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxV": 23.4,
-      "idxN": 23.4,
-      "var": 0.0,
-      "pending": true,
+      "idxN": 23.7,
+      "var": 0.3,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/a4da585e-30f3-f111-84e9-000d3aaff17e",
       "top8": false,
       "n": 1
@@ -297,7 +297,7 @@
       "var": 0.0,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/4b5f6916-56b7-f111-aaac-000d3aa9a289",
-      "top8": false,
+      "top8": true,
       "n": 15
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/8954fb7c-999c-f111-b8db-7c1e524eabf7",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "09/08/2026",
-      "buche": "18",
-      "gara": "TROFEO PARMIGIANO REGGIANO 2026 - 10^",
-      "circolo": "MODENA",
-      "stbl": "38",
-      "ags": 96.0,
-      "pcc": 0.0,
-      "sd": 22.0,
-      "sd_est": null,
-      "cr": 72.0,
-      "sr": 123.0,
-      "idxV": 23.6,
-      "idxN": 23.1,
-      "var": -0.5,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/9e959940-f293-f111-8075-7c1e5285a3ef",
-      "top8": true,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 23.4,
-    "avg_stbl": 35.5,
+    "avg_sd": 23.7,
+    "avg_stbl": 35.0,
     "best_sd": 20.3,
-    "idx_fig": 23.4,
-    "theoretical_idx": 23.4
+    "idx_fig": 23.7,
+    "theoretical_idx": 23.7
   },
-  "updated_at": "08/12/2026 22:36",
+  "updated_at": "09/12/2026 18:36",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2038,6 +2018,12 @@
       "sd": 23.8,
       "iv": 23.4,
       "in": 23.4
+    },
+    {
+      "d": "08/12/2026",
+      "sd": 26.5,
+      "iv": 23.4,
+      "in": 23.7
     }
   ]
 }
