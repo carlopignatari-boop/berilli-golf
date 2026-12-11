@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": "33",
       "ags": 102.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 26.5,
+      "pcc": 0.0,
+      "sd": 26.5,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxV": 23.7,
       "idxN": 23.7,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/9d1e4555-b0f4-f111-84e9-70a8a532fcae",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/463969fb-cca3-f111-b8de-70a8a5a06624",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "20/08/2026",
-      "buche": "18",
-      "gara": "ITINERA TUSCANY CHALLENGE",
-      "circolo": "MODENA",
-      "stbl": "32",
-      "ags": 101.0,
-      "pcc": 0.0,
-      "sd": 26.6,
-      "sd_est": null,
-      "cr": 72.0,
-      "sr": 123.0,
-      "idxV": 23.1,
-      "idxN": 23.1,
-      "var": 0.0,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/8954fb7c-999c-f111-b8db-7c1e524eabf7",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 23.7,
     "theoretical_idx": 23.7
   },
-  "updated_at": "10/12/2026 20:26",
+  "updated_at": "11/12/2026 04:39",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2043,6 +2023,12 @@
       "d": "08/12/2026",
       "sd": 26.5,
       "iv": 23.4,
+      "in": 23.7
+    },
+    {
+      "d": "10/12/2026",
+      "sd": 26.5,
+      "iv": 23.7,
       "in": 23.7
     }
   ]
