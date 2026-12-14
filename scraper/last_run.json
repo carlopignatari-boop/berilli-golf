@@ -7,17 +7,17 @@
       "circolo": "MODENA",
       "stbl": "42",
       "ags": 93.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 18.5,
+      "pcc": 0.0,
+      "sd": 18.5,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxV": 23.7,
-      "idxN": 23.7,
-      "var": 0.0,
-      "pending": true,
+      "idxN": 22.9,
+      "var": -0.8,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/ea4f7a35-0cf7-f111-a2d0-000d3abc9309",
-      "top8": false,
+      "top8": true,
       "n": 1
     },
     {
@@ -357,7 +357,7 @@
       "var": 0.0,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/4b5f6916-56b7-f111-aaac-000d3aa9a289",
-      "top8": true,
+      "top8": false,
       "n": 18
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/333aca75-e0b1-f111-aaac-000d3aa9a289",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "12/09/2026",
-      "buche": "18",
-      "gara": "Finale MercedesTrophy 2026",
-      "circolo": "ARGENTARIO",
-      "stbl": "32",
-      "ags": 105.0,
-      "pcc": 0.0,
-      "sd": 26.7,
-      "sd_est": null,
-      "cr": 72.4,
-      "sr": 138.0,
-      "idxV": 23.1,
-      "idxN": 23.1,
-      "var": 0.0,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/f09a068c-c0ae-f111-aaac-70a8a5a067d8",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 23.7,
-    "avg_stbl": 35.0,
-    "best_sd": 20.3,
-    "idx_fig": 23.7,
-    "theoretical_idx": 23.7
+    "avg_sd": 22.9,
+    "avg_stbl": 36.0,
+    "best_sd": 18.5,
+    "idx_fig": 22.9,
+    "theoretical_idx": 22.9
   },
-  "updated_at": "13/12/2026 19:37",
+  "updated_at": "14/12/2026 02:38",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2056,6 +2036,12 @@
       "sd": 30.1,
       "iv": 23.7,
       "in": 23.7
+    },
+    {
+      "d": "13/12/2026",
+      "sd": 18.5,
+      "iv": 23.7,
+      "in": 22.9
     }
   ]
 }
