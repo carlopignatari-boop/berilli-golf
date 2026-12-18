@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": "28",
       "ags": 106.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 30.1,
+      "pcc": 0.0,
+      "sd": 30.1,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxV": 22.9,
       "idxN": 22.9,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/1847be67-2dfa-f111-a2d0-3833c5c7b1fc",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/213bfa58-c2b4-f111-aaac-7c1e5228d506",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "16/09/2026",
-      "buche": "18",
-      "gara": "WEEKLY BPER BANCA CUP - 9^ Prova",
-      "circolo": "MODENA",
-      "stbl": "31",
-      "ags": 103.0,
-      "pcc": 0.0,
-      "sd": 27.4,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxV": 23.1,
-      "idxN": 23.1,
-      "var": 0.0,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/333aca75-e0b1-f111-aaac-000d3aa9a289",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 22.9,
     "theoretical_idx": 22.9
   },
-  "updated_at": "17/12/2026 17:19",
+  "updated_at": "18/12/2026 10:52",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2061,6 +2041,12 @@
       "d": "13/12/2026",
       "sd": 18.5,
       "iv": 23.7,
+      "in": 22.9
+    },
+    {
+      "d": "17/12/2026",
+      "sd": 30.1,
+      "iv": 22.9,
       "in": 22.9
     }
   ]
